@@ -15,7 +15,6 @@ Após a execução das consultas SQL, o Python é utilizado para tratar os resul
 ## Tecnologias utilizadas
 
 * Python
-* PostgreSQL
 * SQL
 * Pandas
 * Matplotlib
